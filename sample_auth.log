@@ -1,0 +1,10 @@
+Dec 26 08:12:04 auth-server sshd[1021]: Accepted publickey for alice from 192.168.1.15 port 54120 ssh2
+Dec 26 08:14:32 auth-server sshd[1045]: Failed password for invalid user admin from 203.0.113.45 port 49812 ssh2
+Dec 26 08:14:35 auth-server sshd[1045]: Failed password for invalid user admin from 203.0.113.45 port 49813 ssh2
+Dec 26 08:15:10 auth-server sshd[1088]: Failed password for root from 198.51.100.22 port 33210 ssh2
+Dec 26 08:16:02 auth-server sshd[1103]: Accepted password for bob from 10.0.0.8 port 60112 ssh2
+2026-12-26T08:20:00Z auth-api user=alice ip=192.168.1.15 status=SUCCESS
+2026-12-26T08:22:14Z auth-api user=charlie ip=198.51.100.22 status=FAILED
+2026-12-26 08:25:41 | bob | 10.0.0.8 | SUCCESS
+2026-12-26T08:30:05+05:30,dave,2001:db8::10,FAILED
+Dec 26 08:35:00 auth-server systemd-logind[512]: New session 42 of user alice.
